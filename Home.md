@@ -17,7 +17,7 @@
 * AR Foundation - https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@2.2/manual/index.html
 
 **Handy commands**
-git clone https://github.com/auduno/clmtrackr.git
+* git clone https://github.com/auduno/clmtrackr.git
 
 **Our Awesome Team**
 * Mary Li - http://maryli.co/
