@@ -24,13 +24,13 @@
 * Mom: I have! Look, moron, the kids are right here!
 * Dad: Okay, look… 
 * _Close up on Dad._
-* Dad (State 3): You know your mother and I are having some… disagreements, right?
+* Dad (Stage 3): You know your mother and I are having some… disagreements, right?
 * _UI fades in and Face Check begins._
 
 ### Linear Path to Resolution
-* Dad (State 2): I appreciate you being so… present. You see, things have been incredibly difficult.
-* Dad (State 1): We're really trying to work together, though… I believe we can do this.
-* Dad (State 0): Hey, I'm glad you agree! The two of you… your thoughts mean the world to us.
+* Dad (Stage 2): I appreciate you being so… present. You see, things have been incredibly difficult.
+* Dad (Stage 1): We're really trying to work together, though… I believe we can do this.
+* Dad (Stage 0): Hey, I'm glad you agree! The two of you… your thoughts mean the world to us.
 * _UI fades out. Shot of the table._
 * Dad: Look, Donna… They understand. We can't pretend they'll be kids forever.
 * Mom: I suppose…
@@ -41,9 +41,9 @@
 * End.
 
 ### Linear Path to Failure (or Impatient Ending)
-* Dad (State 4): I'm trying to talk to you. Can't you see that?
-* Dad (State 5): Enough. Listen to me while I'm talking to you.
-* Dad (State 6): I am through with not being listened to in my own house!
+* Dad (Stage 4): I'm trying to talk to you. Can't you see that?
+* Dad (Stage 5): Enough. Listen to me while I'm talking to you.
+* Dad (Stage 6): I am through with not being listened to in my own house!
 * _Fade to black._
 * Hmm… where did you go wrong? Was it your fault?
 * Perhaps not… but the power of a face can hardly be denied.
