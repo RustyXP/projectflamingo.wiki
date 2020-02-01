@@ -12,7 +12,8 @@ Text:
 * Goal: Listen to your father to calm him down.
 * Dad starts at angry stage 3.
 * Keep attention on him to get him down to angry stage 2.
-* Smile to get him down to angry stage 1.
+* Keep attention on him to get him down to angry stage 1.
+* Smile to get him down to angry success criteria.
 
 **Level 2:  Mirror emotions**
 * Mom is sad stage 3.
