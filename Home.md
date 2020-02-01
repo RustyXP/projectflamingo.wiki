@@ -9,7 +9,8 @@
 
 
 **Our Awesome Team**
-Mary Li - http://maryli.co/
-Christopher Stephenson - https://github.com/hpufo
-Hankins Feichter - https://www.hankinsfeichter.com/home
-Greg Ludovici - [Sampler of some of his LEGO Productions](https://www.youtube.com/playlist?list=PLRAxuFKDM4gTXPzy7HYSqlLXJKioz4WF-)
+* Mary Li - http://maryli.co/
+* Melissa - 
+* Christopher Stephenson - https://github.com/hpufo
+* Hankins Feichter - https://www.hankinsfeichter.com/home
+* Greg Ludovici - [Sampler of some of his LEGO Productions](https://www.youtube.com/playlist?list=PLRAxuFKDM4gTXPzy7HYSqlLXJKioz4WF-)
