@@ -2,7 +2,7 @@
 * https://discordapp.com/channels/672967462731513882/672967463742210049
 
 **Tools & Versions**
-* [Unity 2018.3.3](unityhub://2018.3.3f1/393bae82dbb8)
+* Unity 2018.3.3 - unityhub://2018.3.3f1/393bae82dbb8
 
 **Unity Setup**
 [Imgur](https://i.imgur.com/nnRzqyr.png)
