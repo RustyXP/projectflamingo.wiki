@@ -1,4 +1,4 @@
-* Useful Links
+**Useful Links**
 * [Working Titles](https://github.com/RustyXP/projectflamingo/wiki/Title-Suggestions)
 
 **Project Flamingo links:**
