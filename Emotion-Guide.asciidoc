@@ -1,0 +1,13 @@
+Emotions:
+
+Listening:
+
+Attention + 80
+Joy < 50
+Anger < 50
+Disgust < 5
+
+
+Affdex ratings:
+
+Saddness
