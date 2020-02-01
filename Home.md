@@ -5,3 +5,4 @@
 **Potential Face Tracking packages:**
 * clmtrackr - https://github.com/auduno/clmtrackr
 * affectiva - https://www.affectiva.com/product/emotion-sdk/
+* kinect in Unity - https://assetstore.unity.com/packages/tools/kinect-with-ms-sdk-7747
