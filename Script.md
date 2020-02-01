@@ -1,5 +1,8 @@
+# Script
+* Smile to Start
+
 ## Tutorial
-* [Title] is a game about faces.
+* This is a game about faces.
 * The expressions you make will effect others.
 * Emotions, gestures, eye contact… All of it has an impact.
 * Now…
@@ -13,7 +16,7 @@
 * A face is worth a thousand words.
 * Many more exist beyond the one you’ve just shared.
 * Good luck.
-* _Fade to opening._
+* _Fade to title, then opening._
 
 ## Level One
 * Dad: …
