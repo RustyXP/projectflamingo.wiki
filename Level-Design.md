@@ -15,10 +15,10 @@ Text:
 * Smile to get him down to angry stage 1.
 
 **Level 2:  Mirror emotions**
-Mom is sad stage 3.
-Match the sad face to bring her to sad stage 2, which is a calm, neutral face. 
-Mirror her calm, neutral face to get her to smile stage.
-Smile at her to get to the success criteria.
+* Mom is sad stage 3.
+* Match the sad face to bring her to sad stage 2, which is a calm, neutral face. 
+* Mirror her calm, neutral face to get her to sad stage 1, a smile. 
+* Smile at her to get to the success criteria.
 
 **Level 3: Counter emotions**
 
