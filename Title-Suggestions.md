@@ -2,7 +2,7 @@
 * Face It
 * Face Off
 * Poker Face
-* Bold Face
+* Bold Faced
 * Open Face
 * Full Face
 * Lose Face
