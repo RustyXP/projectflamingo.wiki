@@ -4,6 +4,9 @@
 **Tools & Versions**
 * Unity 2018.3.3
 
+**Unity Setup**
+[Imgur](https://i.imgur.com/nnRzqyr.png)
+
 **Project Flamingo links:**
 * https://globalgamejam.org/2020/games/code-name-flamingo-7 
 * https://github.com/RustyXP/projectflamingo
@@ -25,3 +28,4 @@
 * Christopher Stephenson - https://github.com/hpufo
 * Hankins Feichter - https://www.hankinsfeichter.com/home
 * Greg Ludovici - [Sampler of some of his LEGO Productions](https://www.youtube.com/playlist?list=PLRAxuFKDM4gTXPzy7HYSqlLXJKioz4WF-)
+
