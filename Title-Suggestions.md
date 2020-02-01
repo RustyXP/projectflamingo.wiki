@@ -21,4 +21,3 @@ Face related:
 * Doubletake
 * Look Twice
 * Second Glance
-* 
