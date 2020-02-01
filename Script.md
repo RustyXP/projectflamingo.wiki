@@ -40,7 +40,7 @@
 * _Fade to black._
 * The first step toward reparation. It's a grueling process, but endlessly worthwhile.
 * Your patience sets an example for all.
-* _Image of Dad thoughtfully talking.*
+* _Image of Dad thoughtfully talking._
 * End.
 
 ### Linear Path to Failure (or Impatient Ending)
