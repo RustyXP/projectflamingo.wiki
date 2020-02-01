@@ -1,29 +1,55 @@
-### Tutorial
+## Tutorial
 * [Title] is a game about faces.
 * The expressions you make will effect others.
+* Emotions, gestures, eye contact… All of it has an impact.
 * Now…
-* Replicate the shown face.
-* _Face One check_
-* SUCCESS!
-* Moving on…
-* Replicate the shown face.
-* _Face Two check_
-* SUCCESS!
-* Again, a face is worth a thousand words.
-* Many more exist beyond those you’ve just shared.
+* Your poor brother. You've always had to work to cheer him up.
+* _Brother fades in, sad._
+* Like now. The poor child.
+* Won't you make him smile?
+* _UI fades in and Face Check begins. When the player succeeds, the brother smiles.*
+* Thank goodness! I'm so glad we figured that out.
+* Now…
+* A face is worth a thousand words.
+* Many more exist beyond the one you’ve just shared.
 * Good luck.
-* _Fade, followed by notebook paper spread to establishing shot_
+* _Fade to opening._
 
-### Level One
+## Level One
 * Dad: …
 * Dad: Pass the salt.
 * Mom: Again with the demands, Richard.
 * Mom: I have had it up to here–
 * Dad: Oh, come on! _You’ve_ had it up to here?!
-* _Zoom to sister_
-* Now, with your faces…
-* Goal: Cheer up your sister before she cries.
-* Mom: Richard, you’re going to make Lucy cry!
-* _Happy/Funny check_
-* SUCCESS!
-* Lucy: Mom, dad… can you not fight?
+* Mom: I have! Look, moron, the kids are right here!
+* Dad: Okay, look… 
+* _Close up on Dad._
+* Dad (State 3): You know your mother and I are having some… disagreements, right?
+* _UI fades in and Face Check begins._
+
+### Linear Path to Resolution
+* Dad (State 2): I appreciate you being so… present. You see, things have been incredibly difficult.
+* Dad (State 1): We're really trying to work together, though… I believe we can do this.
+* Dad (State 0): Hey, I'm glad you agree! The two of you… your thoughts mean the world to us.
+* _UI fades out. Shot of the table._
+* Dad: Look, Donna… They understand. We can't pretend they'll be kids forever.
+* Mom: I suppose…
+* _Fade to black._
+* The first step toward reparation. It's a grueling process, but endlessly worthwhile.
+* Your patience sets an example for all.
+* _Image of Dad thoughtfully talking.*
+* End.
+
+### Linear Path to Failure (or Impatient Ending)
+* Dad (State 4): I'm trying to talk to you. Can't you see that?
+* Dad (State 5): Enough. Listen to me while I'm talking to you.
+* Dad (State 6): I am through with not being listened to in my own house!
+* _Fade to black._
+* Hmm… where did you go wrong? Was it your fault?
+* Perhaps not… but the power of a face can hardly be denied.
+* _Image of Dad angrily leaving._
+* End.
+
+### Revisiting States
+* Dad (Decrease): Anyway, as I was saying…
+* Dad (Increase): Would you listen?!
