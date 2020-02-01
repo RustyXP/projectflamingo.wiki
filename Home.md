@@ -5,7 +5,7 @@
 * Unity 2018.3.3
 
 **Unity Setup**
-[Imgur](https://i.imgur.com/nnRzqyr.png)
+![](https://i.imgur.com/nnRzqyr.png)
 
 **Project Flamingo links:**
 * https://globalgamejam.org/2020/games/code-name-flamingo-7 
