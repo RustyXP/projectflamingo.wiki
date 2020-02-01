@@ -9,7 +9,9 @@
 * clmtrackr - https://github.com/auduno/clmtrackr
 * affectiva - https://www.affectiva.com/product/emotion-sdk/
 * kinect in Unity - https://assetstore.unity.com/packages/tools/kinect-with-ms-sdk-7747
-
+* AR Core (Google) - https://developers.google.com/ar/develop/java/augmented-faces
+* AR Kit 3 (Apple) - https://developer.apple.com/augmented-reality/arkit/
+* AR Foundation - https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@2.2/manual/index.html
 
 **Our Awesome Team**
 * Mary Li - http://maryli.co/
