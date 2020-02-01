@@ -2,10 +2,10 @@
 * https://discordapp.com/channels/672967462731513882/672967463742210049
 
 **Tools & Versions**
-* Unity 2018.3.3
+* [Unity 2018.3.3](unityhub://2018.3.3f1/393bae82dbb8)
 
 **Unity Setup**
-![](https://i.imgur.com/nnRzqyr.png)
+[Imgur](https://i.imgur.com/nnRzqyr.png)
 
 **Project Flamingo links:**
 * https://globalgamejam.org/2020/games/code-name-flamingo-7 
