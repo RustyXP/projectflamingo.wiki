@@ -7,7 +7,7 @@
 * _Brother fades in, sad._
 * Like now. The poor child.
 * Won't you make him smile?
-* _UI fades in and Face Check begins. When the player succeeds, the brother smiles.*
+* _UI fades in and Face Check begins. When the player succeeds, the brother smiles._
 * Thank goodness! I'm so glad we figured that out.
 * Now…
 * A face is worth a thousand words.
