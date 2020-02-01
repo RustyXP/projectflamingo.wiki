@@ -1,5 +1,5 @@
-**Useful Links**
-* [Working Titles](https://github.com/RustyXP/projectflamingo/wiki/Title-Suggestions)
+**Team Discord:**
+* https://discordapp.com/channels/672967462731513882/672967463742210049
 
 **Project Flamingo links:**
 * https://globalgamejam.org/2020/games/code-name-flamingo-7 
