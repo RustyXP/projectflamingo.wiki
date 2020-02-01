@@ -1,5 +1,5 @@
-Useful Links
-Working Titles
+* Useful Links
+* [Working Titles](https://github.com/RustyXP/projectflamingo/wiki/Title-Suggestions)
 
 **Project Flamingo links:**
 * https://globalgamejam.org/2020/games/code-name-flamingo-7 
