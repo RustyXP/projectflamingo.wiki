@@ -3,6 +3,7 @@
 
 **Tools & Versions**
 * Unity 2018.3.3 - unityhub://2018.3.3f1/393bae82dbb8
+*https://github.com/github/gitignore/blob/master/Unity.gitignore
 
 **Unity Setup**
 [Imgur](https://i.imgur.com/nnRzqyr.png)
