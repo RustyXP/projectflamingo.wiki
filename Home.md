@@ -2,7 +2,7 @@
 * https://discordapp.com/channels/672967462731513882/672967463742210049
 
 **Tools & Versions**
-* Unity 2019.3.0f6
+* Unity 2018.3.3
 
 **Project Flamingo links:**
 * https://globalgamejam.org/2020/games/code-name-flamingo-7 
