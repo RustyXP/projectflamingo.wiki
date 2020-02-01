@@ -1,10 +1,21 @@
-Tutorial:
-Text on black:  This is a game about faces.
-Fade
-Text on black: Your expressions will affect others.
-Fade
-UI: Your player's face.
-Text: 
+**Scripting guidelines:**
+* Aim to have the last line of dialog (whatever stays on the screen while you're reacting) be a somewhat directive hint.
+
+**Tutorial:**
+* Text on black:  This is a game about faces.
+* Fade
+* Text on black: Your expressions will affect others.
+* Fade
+* UI: Your face plus the emotion metrics we use.
+* Text: Move your face and see how it affects the emotion tracker.
+* Measure whether the emotions change notably.  If so, start a 5 second countdown timer.
+* Fade
+* UI: Your face, plus another character looking happy.
+* Text: Match the emotions
+* If the player smiles, the heart meter goes up.
+* Fade
+* It's time to repair your relationships.
+
 
 **Level 1:  Pay attention**
 * What follows are still shots, like a Sunday comic or graphic novel.
