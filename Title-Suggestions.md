@@ -17,6 +17,9 @@
 * Face / Time
 * Faceoff
 
+* Put on a Brave Face
+* Face it felix lol
+
 Face related:
 * Doubletake
 * Look Twice
