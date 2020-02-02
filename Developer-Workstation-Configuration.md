@@ -4,4 +4,4 @@
 * Unity Hub will download the correct version of Unity.
 
 Camera Setup
-![](https://imgur.com/7tGgzjz)
+https://imgur.com/7tGgzjz
