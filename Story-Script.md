@@ -24,8 +24,9 @@
 * Mom: Again with the demands, Richard.
 * Mom: I have had it up to here–
 * Dad: Oh, come on! _You’ve_ had it up to here?!
-* Mom: I have! Look, moron, the kids are right here!
-* Dad: Okay, look… 
+* Mom: Not around the kids, please.
+* Dad: Really? Not around the kids? Pretend everything's peachy?!
+* Dad: Look…
 * _Close up on Dad._
 * Dad (Stage 3): You know your mother and I are having some… disagreements, right?
 * _UI fades in and Face Check begins._
