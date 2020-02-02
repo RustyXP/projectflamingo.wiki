@@ -1,0 +1,1 @@
+If a picture is worth a thousand words, then what about the human face? Take on the role of a child at a tense dinner, using face tracking technology to interact with your family members. 
