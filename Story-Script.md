@@ -40,7 +40,6 @@
 * _Fade to black._
 * The first step toward reparation. It's a grueling process, but endlessly worthwhile.
 * Your patience sets an example for all.
-* _Image of Dad thoughtfully talking._
 * End.
 
 ### Linear Path to Failure (or Impatient Ending)
@@ -50,7 +49,6 @@
 * _Fade to black._
 * Hmm… where did you go wrong? Was it your fault?
 * Perhaps not… but the power of a face can hardly be denied.
-* _Image of Dad angrily leaving._
 * End.
 
 ### Revisiting States
